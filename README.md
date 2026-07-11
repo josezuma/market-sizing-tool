@@ -12,15 +12,22 @@
 ```bash
 git clone https://github.com/josezuma/market-sizing-tool.git
 cd market-sizing-tool
-python3 scripts/generate.py
+Calculates market size both ways and produces a formatted slide.
+```
+
+## Demo
+
+```bash
+Calculates market size both ways and produces a formatted slide.
+python3 scripts/calculate.py --tam 2000000000 --sam 500000000 --som 50000000
+Outputs: formatted markdown slide + JSON.
 ```
 
 ## Related
 
 - [yc-pitch-deck-max](https://github.com/josezuma/yc-pitch-deck-max)
-- [traction-chart-builder](https://github.com/josezuma/traction-chart-builder)
-- [fundraising-math](https://github.com/josezuma/fundraising-math)
 - [yc-content-framework](https://github.com/josezuma/yc-content-framework)
+- [+17 more pitch deck tools](https://github.com/josezuma?tab=repositories)
 
 ## License
 
